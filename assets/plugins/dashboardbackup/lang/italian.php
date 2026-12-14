@@ -1,30 +1,12 @@
 <?php
-// ---------------------------------------------------------------
-// :: DashboardBackup
-// ----------------------------------------------------------------
-//
-//
-//
-// ----------------------------------------------------------------
-// :: Copyright & Licencing
-// ----------------------------------------------------------------
-//
-//   GNU General Public License (GPL - http://www.gnu.org/copyleft/gpl.html)
-//
-
-$_lang['pluginname'] = 'DashboardBackup';
-$_lang['backup_button_text'] = 'Backup!';
-$_lang['backupdb_button_text'] = 'Backup Database';
-$_lang['backupdbonly_button_text'] = 'Backup solo Database';
-$_lang['settings_module'] = 'Settings';
-$_lang["backup_outdated_msg"] = 'Questo backup è più vecchio di';
-$_lang['backup_outdated_days'] = 'giorni';
-$_lang['backup_successful'] = 'Backup Eseguito con successo!';
-$_lang['download'] = 'Download';
-$_lang['download_backup'] = 'Download backup';
-$_lang['backup_filename'] = 'Nome file';
-$_lang['backup_filesize'] = 'Dimensione';
+// DashboardEvoBackup 2.0.0 - italian
+$_lang['last_db_backup'] = 'Ultimo backup del database';
+$_lang['last_zip_backup'] = 'Ultimo backup dei file';
+$_lang['backup_filename'] = 'File';
 $_lang['backup_filedate'] = 'Data';
-$_lang['backup_file_options'] = 'Opzioni';
-$_lang['last_db_backup'] = 'Ultimo DataBase Backup';
-$_lang['last_zip_backup'] = 'Ultimo Backup dei files';
+$_lang['backup_filesize'] = 'Dimensione';
+$_lang['download'] = 'Scarica';
+$_lang['no_backup'] = 'Nessun backup';
+$_lang['backup_outdated_msg'] = 'Più vecchio di [+days+] giorni';
+$_lang['open_module'] = 'Apri EvoBackup';
+$_lang['requires_evobackup'] = 'DashboardEvoBackup richiede il modulo EvoBackup 2.0.';

@@ -1,0 +1,8 @@
+{
+  "name": "DashboardEvoBackup",
+  "type": "plugin",
+  "name_in_evo": "DashboardEvoBackup",
+  "category": "Dashboard",
+  "description": "EvoBackup dashboard widget: last database and files backup (requires EvoBackup 2.0) - Evolution CMS 1.4.x and 3.x",
+  "author": "Nicola1971"
+}

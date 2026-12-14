@@ -1,30 +1,12 @@
 <?php
-// ---------------------------------------------------------------
-// :: DashboardBackup
-// ----------------------------------------------------------------
-//
-//
-//
-// ----------------------------------------------------------------
-// :: Copyright & Licencing
-// ----------------------------------------------------------------
-//
-//   GNU General Public License (GPL - http://www.gnu.org/copyleft/gpl.html)
-//
-
-$_lang['pluginname'] = 'DashboardBackup';
-$_lang['backup_button_text'] = 'Архивация сейчас!';
-$_lang['backupdb_button_text'] = 'База данных резервного копирования';
-$_lang['backupdbonly_button_text'] = 'Только резервная база данных';
-$_lang['settings_module'] = 'настройки';
-$_lang["backup_outdated_msg"] = 'Эта резервная копия старше, чем ';
-$_lang['backup_outdated_days'] = 'дней';
-$_lang['backup_successful'] = 'Успешное резервирование!';
-$_lang['download_backup'] = 'Скачать Резервное копирование';
-$_lang['download'] = 'Скачать';
-$_lang['backup_filename'] = 'Имя файла';
-$_lang['backup_filesize'] = 'Размер файла';
+// DashboardEvoBackup 2.0.0 - russian
+$_lang['last_db_backup'] = 'Последняя копия базы данных';
+$_lang['last_zip_backup'] = 'Последняя копия файлов';
+$_lang['backup_filename'] = 'Файл';
 $_lang['backup_filedate'] = 'Дата';
-$_lang['backup_file_options'] = 'Опции';
-$_lang['last_db_backup'] = 'Последняя резервная копия db';
-$_lang['last_zip_backup'] = 'Последние файлы';
+$_lang['backup_filesize'] = 'Размер';
+$_lang['download'] = 'Скачать';
+$_lang['no_backup'] = 'Нет копий';
+$_lang['backup_outdated_msg'] = 'Старше [+days+] дн.';
+$_lang['open_module'] = 'Открыть EvoBackup';
+$_lang['requires_evobackup'] = 'Для DashboardEvoBackup нужен модуль EvoBackup 2.0.';

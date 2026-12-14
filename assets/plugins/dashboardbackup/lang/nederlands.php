@@ -1,30 +1,12 @@
 <?php
-// ---------------------------------------------------------------
-// :: DashboardBackup
-// ----------------------------------------------------------------
-//
-//
-//
-// ----------------------------------------------------------------
-// :: Copyright & Licencing
-// ----------------------------------------------------------------
-//
-//   GNU General Public License (GPL - http://www.gnu.org/copyleft/gpl.html)
-//
-
-$_lang['pluginname'] = 'DashboardBackup';
-$_lang['backup_button_text'] = 'Backup maken!';
-$_lang['backupdb_button_text'] = 'Backup Database';
-$_lang['backupdbonly_button_text'] = 'Backup Database Only';
-$_lang['settings_module'] = 'Instellingen';
-$_lang["backup_outdated_msg"] = 'Deze back-up is ouder dan ';
-$_lang['backup_outdated_days'] = 'dagen';
-$_lang['backupzip_successful'] = 'Archief Backup gelukt!';
-$_lang['download'] = 'Download';
-$_lang['download_backup'] = 'Download backup';
-$_lang['backup_filename'] = 'Bestandsnaam';
-$_lang['backup_filesize'] = 'Bestandsgrootte';
+// DashboardEvoBackup 2.0.0 - nederlands
+$_lang['last_db_backup'] = 'Laatste databaseback-up';
+$_lang['last_zip_backup'] = 'Laatste bestandsback-up';
+$_lang['backup_filename'] = 'Bestand';
 $_lang['backup_filedate'] = 'Datum';
-$_lang['backup_file_options'] = 'Opties';
-$_lang['last_db_backup'] = 'Laatste DataBase Backup';
-$_lang['last_zip_backup'] = 'Laatste bestanden back-up';
+$_lang['backup_filesize'] = 'Grootte';
+$_lang['download'] = 'Downloaden';
+$_lang['no_backup'] = 'Geen back-up';
+$_lang['backup_outdated_msg'] = 'Ouder dan [+days+] dag(en)';
+$_lang['open_module'] = 'EvoBackup openen';
+$_lang['requires_evobackup'] = 'DashboardEvoBackup vereist de module EvoBackup 2.0.';
