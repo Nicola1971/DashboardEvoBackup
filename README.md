@@ -2,7 +2,7 @@
 
 EvoBackup dashboard widget: last database and files backup.
 
-**more info and instructions**: https://www.tattoocms.it/extras/plugins/dashboardevobackup.html
+**more info and instructions**: https://www.tattoocms.it/extras/dashboard-widgets/dashboardevobackup.html
 
 Requires the **[EvoBackup 2.0](https://github.com/Nicola1971/EvoBackup)** module, Evolution CMS 1.4.x or 3.x (tested on 1.4.37 and 3.5.12), PHP 7.4 – 8.4.
 The same package works on both versions.
